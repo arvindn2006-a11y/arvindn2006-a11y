@@ -1,16 +1,62 @@
-## Hi there 👋
 
-<!--
-**arvindn2006-a11y/arvindn2006-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Arvind N</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Developer | Tech Enthusiast | Innovator</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Building creative solutions through technology.
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+- Passionate about software development and innovation.
+- Interested in building real-world solutions.
+- Hackathon participant and project developer.
+- Always learning and exploring new technologies.
+
+## 🚀 Featured Projects
+
+### 1. Suvai
+Smart Canteen Billing & Management System.
+
+### 2. InternShield
+Smart platform for detecting internship scams.
+
+### 3. Campus BloodConnect
+Campus emergency blood donor connection network.
+
+## 🏆 Achievements
+
+- Smart India Hackathon Participant
+- RVS Ideathon Finalist
+- Nehru Hackathon Participant
+- GenAI Hackathon Participant
+
+## 💻 Skills & Technologies
+
+- Python
+- Java
+- C++
+- HTML & CSS
+- JavaScript
+- React
+- Flutter
+- Django
+- Flask
+- Firebase
+- PostgreSQL
+- Git & GitHub
+
+## 🌐 Connect With Me
+
+- Portfolio: https://arvind-portfolio-ten-kappa.vercel.app/
+- GitHub: https://github.com/arvindn2006-a11y
+- LinkedIn: https://www.linkedin.com/in/arvind-n-4379172b6?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+---
+
+<p align="center">
+  <b>Thanks for visiting my profile! 🚀</b>
+</p>
+
