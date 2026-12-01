@@ -1,62 +1,80 @@
+⚡ A R V I N D
 
-<h1 align="center">Hi 👋, I'm Arvind N</h1>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=650&lines=COMPUTER+SCIENCE+%26+DATA+ANALYTICS;AI+%26+FULL+STACK+DEVELOPER;BUILDING+IDEAS+INTO+REALITY;WELCOME+TO+MY+DIGITAL+WORLD" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F7FF,50:7000FF,100:000000&height=180&section=header&text=ARVIND&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%" />
 
-<h3 align="center">Developer | Tech Enthusiast | Innovator</h3>
+AI ENTHUSIAST // DEVELOPER // TECH EXPLORER
 
-<p align="center">
-  Building creative solutions through technology.
-</p>
+</div>
 
----
+⸻
 
-## 👨‍💻 About Me
+> SYSTEM INITIALIZED
 
-- Passionate about software development and innovation.
-- Interested in building real-world solutions.
-- Hackathon participant and project developer.
-- Always learning and exploring new technologies.
+root@arvind:~$ whoami
+Name       : Arvind
+Education  : CSDA Student
+College    : KPR College of Arts Science & Research
+Focus      : Artificial Intelligence & Development
+Mindset    : Learn. Build. Innovate.
+Status     : Always Building...
 
-## 🚀 Featured Projects
+⚡ > ABOUT ME
 
-### 1. Suvai
-Smart Canteen Billing & Management System.
+* 🎓 Computer Science with Data Analytics student.
+* 🤖 Exploring Artificial Intelligence and Generative AI.
+* 💻 Interested in Full Stack and App Development.
+* 🚀 Building real-world projects and innovative solutions.
+* 🧠 Always learning new technologies and experimenting.
 
-### 2. InternShield
-Smart platform for detecting internship scams.
+🛠️ > TECH ARSENAL
 
-### 3. Campus BloodConnect
-Campus emergency blood donor connection network.
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,react,nextjs,nodejs,firebase,supabase,mongodb,postgres,git,github,vscode&perline=8" />
+</div>
 
-## 🏆 Achievements
+📡 > FEATURED PROJECTS
 
-- Smart India Hackathon Participant
-- RVS Ideathon Finalist
-- Nehru Hackathon Participant
-- GenAI Hackathon Participant
+Project	Description
+🌐 Portfolio	My personal developer portfolio
+💪 FitBuddy	Fitness-focused project
+🚀 Lyvan	Web project
 
-## 💻 Skills & Technologies
+Explore my work: Portfolio
 
-- Python
-- Java
-- C++
-- HTML & CSS
-- JavaScript
-- React
-- Flutter
-- Django
-- Flask
-- Firebase
-- PostgreSQL
-- Git & GitHub
+📊 > GITHUB STATISTICS
 
-## 🌐 Connect With Me
+<div align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arvindn2006-a11y&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arvindn2006-a11y&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="90%" src="https://streak-stats.demolab.com?user=arvindn2006-a11y&theme=tokyonight&hide_border=true" />
+</div>
 
-- Portfolio: https://arvind-portfolio-ten-kappa.vercel.app/
-- GitHub: https://github.com/arvindn2006-a11y
-- LinkedIn: https://www.linkedin.com/in/arvind-n-4379172b6?utm_source=share_via&utm_content=profile&utm_medium=member_ios
----
+🐍 > CONTRIBUTION MATRIX
 
-<p align="center">
-  <b>Thanks for visiting my profile! 🚀</b>
-</p>
+<div align="center">
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
+</div>
 
+🌐 > CONNECT WITH ME
+
+<div align="center">
+<a href="https://github.com/arvindn2006-a11y">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://arvind-portfolio-ten-kappa.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-00F7FF?style=for-the-badge&logo=vercel&logoColor=black" />
+</a>
+</div>
+
+⸻
+
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=arvindn2006-a11y&style=for-the-badge&color=blueviolet" />
+
+BUILD. BREAK. LEARN. REPEAT.
+
+⚡ Turning imagination into innovation.
+
+</div>
