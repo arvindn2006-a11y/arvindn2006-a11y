@@ -1,80 +1,58 @@
-⚡ A R V I N D
+⚡ ARVIND.exe
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=650&lines=COMPUTER+SCIENCE+%26+DATA+ANALYTICS;AI+%26+FULL+STACK+DEVELOPER;BUILDING+IDEAS+INTO+REALITY;WELCOME+TO+MY+DIGITAL+WORLD" />
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F7FF,50:7000FF,100:000000&height=180&section=header&text=ARVIND&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%" />
-
-AI ENTHUSIAST // DEVELOPER // TECH EXPLORER
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:090979,100:00F5FF&height=220&section=header&text=ARVIND&fontSize=85&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=THE%20MIND%20BEHIND%20THE%20MACHINE&descSize=16&descAlignY=60" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2200&pause=700&color=00F7FF&center=true&vCenter=true&width=750&lines=AI+%26+FULL+STACK+DEVELOPER;BUILDING+THE+FUTURE+WITH+CODE;THINK+BEYOND+LIMITS;INNOVATE.+CREATE.+DOMINATE." />
+<br/>
 </div>
 
 ⸻
 
-> SYSTEM INITIALIZED
+01 // SYSTEM PROFILE
 
-root@arvind:~$ whoami
-Name       : Arvind
-Education  : CSDA Student
-College    : KPR College of Arts Science & Research
-Focus      : Artificial Intelligence & Development
-Mindset    : Learn. Build. Innovate.
-Status     : Always Building...
+USER: ARVIND
+ROLE: Developer | AI Enthusiast
+EDUCATION: Computer Science & Data Analytics
+INSTITUTION: KPR College of Arts Science & Research
+MISSION: Turning Ideas Into Innovation
+CURRENT_STATUS: BUILDING THE FUTURE
 
-⚡ > ABOUT ME
+I don’t just write code. I build experiences, solve problems and turn ambitious ideas into reality.
 
-* 🎓 Computer Science with Data Analytics student.
-* 🤖 Exploring Artificial Intelligence and Generative AI.
-* 💻 Interested in Full Stack and App Development.
-* 🚀 Building real-world projects and innovative solutions.
-* 🧠 Always learning new technologies and experimenting.
-
-🛠️ > TECH ARSENAL
+02 // TECH ARSENAL
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,react,nextjs,nodejs,firebase,supabase,mongodb,postgres,git,github,vscode&perline=8" />
+<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,react,nextjs,nodejs,firebase,supabase,mongodb,postgres,git,github,vscode&theme=dark&perline=8"/>
 </div>
 
-📡 > FEATURED PROJECTS
+03 // SELECTED MISSIONS
 
-Project	Description
-🌐 Portfolio	My personal developer portfolio
-💪 FitBuddy	Fitness-focused project
-🚀 Lyvan	Web project
+PROJECT	LIVE ACCESS
+Personal Portfolio	EXPLORE ↗
+FitBuddy	EXPLORE ↗
+Lyvan	EXPLORE ↗
 
-Explore my work: Portfolio
-
-📊 > GITHUB STATISTICS
+04 // GITHUB INTELLIGENCE
 
 <div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arvindn2006-a11y&show_icons=true&theme=tokyonight&hide_border=true" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arvindn2006-a11y&layout=compact&theme=tokyonight&hide_border=true" />
-<img width="90%" src="https://streak-stats.demolab.com?user=arvindn2006-a11y&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arvindn2006-a11y&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F7FF&icon_color=7000FF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arvindn2006-a11y&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F7FF"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=arvindn2006-a11y&theme=tokyonight&hide_border=true&background=050816&ring=00F7FF&fire=7000FF&currStreakLabel=00F7FF"/>
 </div>
 
-🐍 > CONTRIBUTION MATRIX
+05 // CONTRIBUTION MATRIX
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution animation"/>
 </div>
 
-🌐 > CONNECT WITH ME
+06 // ESTABLISH CONNECTION
 
 <div align="center">
-<a href="https://github.com/arvindn2006-a11y">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://arvind-portfolio-ten-kappa.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-00F7FF?style=for-the-badge&logo=vercel&logoColor=black" />
-</a>
-</div>
+<br/>
+<img src="https://komarev.com/ghpvc/?username=arvindn2006-a11y&style=for-the-badge&color=00F7FF&label=PROFILE+VISITORS"/>
 
-⸻
+NO LIMITS. NO SHORTCUTS. ONLY INNOVATION.
 
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=arvindn2006-a11y&style=for-the-badge&color=blueviolet" />
-
-BUILD. BREAK. LEARN. REPEAT.
-
-⚡ Turning imagination into innovation.
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:090979,100:020024&height=120&section=footer"/>
 </div>
