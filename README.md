@@ -1,45 +1,61 @@
- <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B16,50:111B35,100:063B50&height=230&section=header&text=ARVIND&fontSize=90&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=DEVELOPER%20%7C%20AI%20ENTHUSIAST%20%7C%20TECH%20EXPLORER&descSize=16&descColor=00E5FF&descAlignY=72" width="100%"/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Reality.;Exploring+AI+%26+Modern+Technology.;Learning.+Creating.+Innovating." />
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:050816,35:111B35,70:312E81,100:00E5FF&text=ARVIND&fontSize=105&fontColor=FFFFFF&stroke=00E5FF&strokeWidth=2&animation=twinkling&fontAlignY=43&desc=DEVELOPER%20%7C%20AI%20ENTHUSIAST%20%7C%20INNOVATOR&descSize=17&descColor=00E5FF&descAlignY=70" width="100%"/>
 <br/>
+<img src="./arvind.jpeg" width="210" alt="Arvind's Profile Photo"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=20&duration=2200&pause=700&color=00E5FF&center=true&vCenter=true&width=700&height=55&lines=FULL+STACK+DEVELOPER;ARTIFICIAL+INTELLIGENCE+ENTHUSIAST;BUILDING+IDEAS+INTO+REALITY;LEARN.+BUILD.+INNOVATE." />
+<br/>
+<a href="https://arvind-portfolio-ten-kappa.vercel.app/">
+<img src="https://img.shields.io/badge/MY_PORTFOLIO-00E5FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+<a href="https://github.com/arvindn2006-a11y">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+Computer Science & Data Analytics | KPRCAS
+
 </div>
 
 ⸻
 
-👋 About Me
+👋 ABOUT ME
 
-Hi! I’m Arvind, a Computer Science with Data Analytics student at KPR College of Arts Science & Research.
+Hey! I’m Arvind, a Computer Science with Data Analytics student at KPR College of Arts Science & Research.
 
-I’m passionate about technology, software development and artificial intelligence. I enjoy turning ideas into practical projects and continuously learning new tools.
+I’m passionate about technology, software development and artificial intelligence. I enjoy transforming ideas into practical digital solutions.
 
-* 🎓 Computer Science with Data Analytics
-* 🤖 Exploring Artificial Intelligence & Generative AI
-* 💻 Interested in Web and App Development
-* 🚀 Participating in Hackathons and Innovation Challenges
-* 🌱 Always learning and building something new
+* 🎓 Computer Science with Data Analytics student
+* 🤖 Exploring Artificial Intelligence and Generative AI
+* 💻 Interested in Full Stack and App Development
+* 🚀 Building real-world projects
+* 🏆 Participating in Hackathons and Innovation Challenges
+* 🌱 Continuously learning and experimenting with new technologies
 
 ⸻
 
-🧰 Technologies & Tools
+⚡ TECH STACK
 
 <div align="center">
 
-Programming
+Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,c,js&perline=4" />
+<img src="https://skillicons.dev/icons?i=python,java,c,js&theme=dark"/>
 
-Frontend & Backend
+Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs&perline=5" />
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs&theme=dark"/>
 
-Database & Development Tools
+Backend & Database
 
-<img src="https://skillicons.dev/icons?i=firebase,supabase,mongodb,postgres,git,github,vscode,vercel&perline=4" />
+<img src="https://skillicons.dev/icons?i=nodejs,firebase,supabase,mongodb,postgres&theme=dark"/>
+
+Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark"/>
 </div>
 
 ⸻
 
-🚀 Featured Projects
+🚀 FEATURED PROJECTS
 
 <table>
 <tr>
@@ -47,19 +63,27 @@ Database & Development Tools
 
 🌐 Personal Portfolio
 
-My personal website showcasing my profile, skills and development journey.
+My personal developer portfolio showcasing my profile, skills and development journey.
 
-View Portfolio →
-
+<a href="https://arvind-portfolio-ten-kappa.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-00E5FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+<a href="https://github.com/arvindn2006-a11y?tab=repositories">
+<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 </td>
 <td width="50%" valign="top">
 
 💪 FitBuddy
 
-A fitness-focused web project built to explore interactive web development.
+A fitness-focused web project exploring interactive web development and digital fitness experiences.
 
-View Project →
-
+<a href="https://fitbuddy-neon.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-00E5FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+<a href="https://github.com/arvindn2006-a11y?tab=repositories">
+<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 </td>
 </tr>
 <tr>
@@ -67,58 +91,67 @@ View Project →
 
 ⚡ Lyvan
 
-A web development project focused on creating a modern digital experience.
+A modern web development project focused on creating a digital experience.
 
-View Project →
-
+<a href="https://lyvan-cth9.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-00E5FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+<a href="https://github.com/arvindn2006-a11y?tab=repositories">
+<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 </td>
 <td width="50%" valign="top">
 
 💡 More Projects
 
-Explore my GitHub repositories to discover more experiments and projects.
+Explore my repositories, experiments and development journey.
 
-Explore GitHub →
-
+<a href="https://github.com/arvindn2006-a11y?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECTS-7000FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 </td>
 </tr>
 </table>
 
 ⸻
 
-🏆 Achievements & Experience
+🏆 ACHIEVEMENTS & EXPERIENCE
 
-* NPTEL Elite Certification
-* Smart India Hackathon 2025 Participant
-* RVS Ideathon Finalist
-* GenAI Hackathon Participant
-* App Development Intern – CodeAlpha
-* Web Development Intern – Cognifyz
-* Participant in multiple hackathons and innovation events
+* 🥇 NPTEL Elite Certification
+* 🚀 Smart India Hackathon 2025 Participant
+* 💡 RVS Ideathon Finalist
+* 🤖 GenAI Hackathon Participant
+* 📱 App Development Intern – CodeAlpha
+* 💻 Web Development Intern – Cognifyz
+* ⚡ Participated in multiple hackathons and innovation events
 
 ⸻
 
-📊 GitHub Statistics
+📊 GITHUB STATISTICS
 
 <div align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=arvindn2006-a11y&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arvindn2006-a11y&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-<img width="80%" src="https://streak-stats.demolab.com?user=arvindn2006-a11y&theme=tokyonight&hide_border=true&background=0D1117"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=arvindn2006-a11y&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D1A&title_color=00E5FF&icon_color=8B5CF6&text_color=FFFFFF"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arvindn2006-a11y&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D1A&title_color=00E5FF&text_color=FFFFFF"/>
+<img width="100%" src="https://streak-stats.demolab.com?user=arvindn2006-a11y&theme=tokyonight&hide_border=true&background=080D1A&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF"/>
 </div>
 
 ⸻
 
-🌐 Let’s Connect
+🌐 CONNECT WITH ME
 
 <div align="center">
 <a href="https://github.com/arvindn2006-a11y">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://arvind-portfolio-ten-kappa.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-00B8D9?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-00E5FF?style=for-the-badge&logo=vercel&logoColor=black"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=arvindn2006-a11y&style=flat-square&color=00B8D9&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=arvindn2006-a11y&style=for-the-badge&color=7000FF&label=PROFILE+VISITORS"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=17&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=THINK+BEYOND+LIMITS;CREATE+WITHOUT+BOUNDARIES;THE+FUTURE+STARTS+WITH+YOU"/>
 
-Turning curiosity into creativity.
+BUILD. INNOVATE. REPEAT.
 
+</div>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:312E81,100:050816&height=130&section=footer" width="100%"/>
 </div>
