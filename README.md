@@ -134,19 +134,21 @@ PDF text extraction, read-aloud, translation and speech translation prototype.
 
 ---
 
+
 <h2 align="center">📊 GITHUB STATISTICS</h2>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=arvindn2006-a11y&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" width="49%" alt="GitHub Stats"/>
+<img src="./profile/stats.svg" width="49%" alt="GitHub Stats"/>
 
 <img src="https://streak-stats.demolab.com?user=arvindn2006-a11y&theme=tokyonight&hide_border=true" width="49%" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arvindn2006-a11y&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" width="55%" alt="Top Languages"/>
+<img src="./profile/top-langs.svg" width="55%" alt="Top Languages"/>
 
 </div>
+
 
 ---
 
