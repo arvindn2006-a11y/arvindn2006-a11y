@@ -156,12 +156,11 @@ PDF text extraction, read-aloud, translation and speech translation prototype.
 
 ---
 
+
 <h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/arvindn2006-a11y/arvindn2006-a11y/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
-
+<img src="https://raw.githubusercontent.com/arvindn2006-a11y/arvindn2006-a11y/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
 </div>
 
 ---
